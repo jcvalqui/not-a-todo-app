@@ -4,12 +4,12 @@
     <title>Not a To-Do App</title>
     <item>
       <title>0.2</title>
-      <description><![CDATA[Primera versión pública. Incluye la búsqueda de actualizaciones.]]></description>
-      <pubDate>Fri, 04 Dec 2026 05:23:05 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
+      <description><![CDATA[Configuración ahora se desplaza cuando no cabe en la pantalla.]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:26:05 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
       <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/jcvalqui/not-a-todo-app/releases/download/v0.2-51/Not-a-To-Do-App.zip" type="application/octet-stream" sparkle:edSignature="tXQdmXd2GddSVpUHkPmx2q8CvduxLuyupYxTciJyEXYQ8QWjRmwdJjK5T0G507Hn4sw6XIAyHEQBG67MfXezBQ==" length="2238503" />
+      <enclosure url="https://github.com/jcvalqui/not-a-todo-app/releases/download/v0.2-52/Not-a-To-Do-App.zip" type="application/octet-stream" sparkle:edSignature="Lf20STKl6k42ahc3OBvKWvvqnbRknVSj5ZDeF2FvUTw3TQkN4SlK+K2dA972uwwKuPlaPh5jOTgG3XQqEWCDAg==" length="2248113" />
     </item>
   </channel>
 </rss>
