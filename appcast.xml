@@ -5,11 +5,11 @@
     <item>
       <title>0.2</title>
       <description><![CDATA[Primera versión pública. Incluye la búsqueda de actualizaciones.]]></description>
-      <pubDate>Fri, 04 Dec 2026 05:09:16 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
+      <pubDate>Fri, 04 Dec 2026 05:23:05 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
       <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/jcvalqui/not-a-todo-app/releases/download/v0.2-49/Not-a-To-Do-App.zip" type="application/octet-stream" sparkle:edSignature="fi6uvBx1YDZDzeMkDJ345azqAWrhWU3LXn7iRiPIE9gXI+CcFLseI7JoH4jEWh1EHwd8Oh5FFq5TBDZ/QzcTBw==" length="2238507" />
+      <enclosure url="https://github.com/jcvalqui/not-a-todo-app/releases/download/v0.2-51/Not-a-To-Do-App.zip" type="application/octet-stream" sparkle:edSignature="tXQdmXd2GddSVpUHkPmx2q8CvduxLuyupYxTciJyEXYQ8QWjRmwdJjK5T0G507Hn4sw6XIAyHEQBG67MfXezBQ==" length="2238503" />
     </item>
   </channel>
 </rss>
